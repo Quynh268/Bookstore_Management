@@ -1,0 +1,36 @@
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\DTO\bin\Debug\DTO.dll.config
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\DTO\bin\Debug\DTO.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\DTO\bin\Debug\DTO.pdb
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.csproj.AssemblyReference.cache
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.Properties.Resources.resources
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.csproj.GenerateResource.cache
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.csproj.CoreCompileInputs.cache
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.pdb
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\DTO\bin\Debug\DTO.dll.config
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\DTO\bin\Debug\DTO.dll
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\DTO\bin\Debug\DTO.pdb
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.csproj.AssemblyReference.cache
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.Properties.Resources.resources
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.csproj.GenerateResource.cache
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.csproj.CoreCompileInputs.cache
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.dll
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.pdb
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\DTO\bin\Debug\DTO.dll.config
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\DTO\bin\Debug\DTO.dll
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\DTO\bin\Debug\DTO.pdb
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.csproj.AssemblyReference.cache
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.Properties.Resources.resources
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.csproj.GenerateResource.cache
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.csproj.CoreCompileInputs.cache
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.dll
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.pdb
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\DTO\bin\Debug\DTO.dll.config
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\DTO\bin\Debug\DTO.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\DTO\bin\Debug\DTO.pdb
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.csproj.AssemblyReference.cache
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.Properties.Resources.resources
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.csproj.GenerateResource.cache
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.csproj.CoreCompileInputs.cache
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\DTO\obj\Debug\DTO.pdb

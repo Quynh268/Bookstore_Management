@@ -1,0 +1,354 @@
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.csproj.AssemblyReference.cache
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.frmDangNhap.resources
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.frmMain.resources
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.Properties.Resources.resources
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.csproj.GenerateResource.cache
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.csproj.CoreCompileInputs.cache
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\Nhom4_BOOKSTORE.exe.config
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\Nhom4_BOOKSTORE.exe
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\Nhom4_BOOKSTORE.pdb
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\BLL.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DAL.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DTO.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\BLL.pdb
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\BLL.dll.config
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DAL.pdb
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DAL.dll.config
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DTO.pdb
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DTO.dll.config
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BO.2B6FA83B.Up2Date
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.exe
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.pdb
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.UserControls.UC_PhieuNhap.resources
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\log4net.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\log4net.pdb
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\log4net.xml
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\cs\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\da\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\de\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\en\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\es\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fi\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fr\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\hu\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\it\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ja\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ko\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nb-NO\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nl\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pl\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pt\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ru\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sk\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sv\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\th\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\tr\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHS\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHT\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\cs\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\da\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\de\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\en\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\es\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fi\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fr\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\hu\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\it\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ja\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ko\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nb-NO\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nl\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pl\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pt\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ru\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sk\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sv\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\th\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\tr\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHS\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHT\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\cs\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\da\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\de\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\en\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\es\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fi\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fr\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\hu\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\it\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ja\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ko\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nb-NO\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nl\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pl\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pt\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ru\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sk\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sv\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\th\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\tr\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHS\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHT\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.UserControls.UC_ThongKe.resources
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\Nhom4_BOOKSTORE.exe.config
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\Nhom4_BOOKSTORE.exe
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\Nhom4_BOOKSTORE.pdb
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\BLL.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DAL.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DTO.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\log4net.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\BLL.pdb
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\BLL.dll.config
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DAL.pdb
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DAL.dll.config
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DTO.pdb
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DTO.dll.config
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\log4net.pdb
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\log4net.xml
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\cs\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\da\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\de\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\en\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\es\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fi\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fr\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\hu\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\it\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ja\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ko\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nb-NO\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nl\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pl\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pt\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ru\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sk\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sv\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\th\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\tr\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHS\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHT\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\cs\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\da\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\de\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\en\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\es\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fi\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fr\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\hu\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\it\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ja\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ko\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nb-NO\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nl\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pl\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pt\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ru\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sk\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sv\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\th\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\tr\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHS\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHT\CrystalDecisions.ReportSource.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\cs\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\da\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\de\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\en\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\es\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fi\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fr\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\hu\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\it\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ja\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ko\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nb-NO\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nl\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pl\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pt\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ru\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sk\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sv\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\th\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\tr\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHS\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHT\CrystalDecisions.Shared.resources.dll
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.csproj.AssemblyReference.cache
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.frmDangNhap.resources
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.frmMain.resources
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.Properties.Resources.resources
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.UserControls.UC_PhieuNhap.resources
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.UserControls.UC_ThongKe.resources
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.csproj.GenerateResource.cache
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.csproj.CoreCompileInputs.cache
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BO.2B6FA83B.Up2Date
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.exe
+C:\Users\lekha\Documents\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.pdb
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\Nhom4_BOOKSTORE.exe.config
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\Nhom4_BOOKSTORE.exe
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\Nhom4_BOOKSTORE.pdb
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\BLL.dll
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.Shared.dll
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DAL.dll
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DTO.dll
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\log4net.dll
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\BLL.pdb
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\BLL.dll.config
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DAL.pdb
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DAL.dll.config
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DTO.pdb
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DTO.dll.config
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\log4net.pdb
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\log4net.xml
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.csproj.AssemblyReference.cache
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.frmDangNhap.resources
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.frmMain.resources
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.Properties.Resources.resources
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.UserControls.UC_PhieuNhap.resources
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.UserControls.UC_ThongKe.resources
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.csproj.GenerateResource.cache
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.csproj.CoreCompileInputs.cache
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BO.2B6FA83B.Up2Date
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.exe
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.pdb
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.UserControls.UC_TrangChu.resources
+D:\ToiHocHanh\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\Nhom4_BOOKSTORE.exe.config
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\Nhom4_BOOKSTORE.exe
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\Nhom4_BOOKSTORE.pdb
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\BLL.dll
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.Shared.dll
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DAL.dll
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DTO.dll
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\log4net.dll
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\BLL.pdb
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\BLL.dll.config
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DAL.pdb
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DAL.dll.config
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DTO.pdb
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DTO.dll.config
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\log4net.pdb
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\log4net.xml
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.csproj.AssemblyReference.cache
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.frmDangNhap.resources
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.frmMain.resources
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.Properties.Resources.resources
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.UserControls.UC_PhieuNhap.resources
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.UserControls.UC_ThongKe.resources
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.UserControls.UC_TrangChu.resources
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.csproj.GenerateResource.cache
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.csproj.CoreCompileInputs.cache
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BO.2B6FA83B.Up2Date
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.exe
+D:\HK5\Hệ Quản Trị Cơ Sở Dữ Liệu\Nhom4_DoAn\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE#2\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.pdb
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\Nhom4_BOOKSTORE.exe.config
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\Nhom4_BOOKSTORE.exe
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\Nhom4_BOOKSTORE.pdb
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\BLL.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DAL.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DTO.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\log4net.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\BLL.pdb
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\BLL.dll.config
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DAL.pdb
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DAL.dll.config
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DTO.pdb
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\DTO.dll.config
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\log4net.pdb
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\log4net.xml
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\cs\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\da\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\de\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\en\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\es\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fi\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fr\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\hu\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\it\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ja\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ko\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nb-NO\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nl\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pl\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pt\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ru\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sk\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sv\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\th\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\tr\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHS\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHT\CrystalDecisions.CrystalReports.Engine.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\cs\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\da\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\de\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\en\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\es\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fi\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fr\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\hu\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\it\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ja\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ko\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nb-NO\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nl\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pl\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pt\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ru\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sk\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sv\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\th\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\tr\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHS\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHT\CrystalDecisions.ReportSource.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\cs\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\da\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\de\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\en\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\es\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fi\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\fr\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\hu\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\it\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ja\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ko\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nb-NO\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\nl\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pl\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\pt\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\ru\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sk\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\sv\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\th\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\tr\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHS\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\bin\Debug\zh-CHT\CrystalDecisions.Shared.resources.dll
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.csproj.AssemblyReference.cache
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.frmDangNhap.resources
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.frmMain.resources
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.Properties.Resources.resources
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.UserControls.UC_PhieuNhap.resources
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.UserControls.UC_ThongKe.resources
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.UserControls.UC_TrangChu.resources
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.csproj.GenerateResource.cache
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.csproj.CoreCompileInputs.cache
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BO.2B6FA83B.Up2Date
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.exe
+C:\Users\Thinkpad\Documents\Kỳ 5\HQTCSDL\Final\Nhom4_BOOKSTORE#3\Nhom4_BOOKSTORE\Nhom4_BOOKSTORE\obj\Debug\Nhom4_BOOKSTORE.pdb
